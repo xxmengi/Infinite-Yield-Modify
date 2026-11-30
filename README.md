@@ -1,5 +1,5 @@
 # Infinite Yield – Modified Edition
-
+currentVersion = 6.5
 This script is based on **Infinite Yield**, which is completely open-source. All original credits go to the amazing developers and contributors who created and maintain it.
 
 **Original Infinite Yield Source:**  
